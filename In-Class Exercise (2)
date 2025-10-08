@@ -1,1 +1,5 @@
-
+answer = int(input("Please solve: 4+2= "))
+if answer == 6:
+    print("Correct!")
+else:
+    print("Wrong, Try Again")
